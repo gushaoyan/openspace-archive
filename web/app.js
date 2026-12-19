@@ -80,12 +80,13 @@
 
   function openLb(key, it, lb) {
     var m = state.data;
-    $('lbImg').src = it.file;
+    $('lbImg').src = it.preview || it.file;
     $('lbTitle').textContent = lb.title;
     $('lbSub').textContent = lb.sub;
     $('lbDesc').textContent = it.desc || '';
     $('lbDesc').style.display = it.desc ? '' : 'none';
     var dl = $('lbDl'); dl.href = it.file; dl.download = lb.title + '.png';
+    var og = $('lbOrig'); if (og) { og.href = it.file; og.style.display = ''; }
     $('lightbox').hidden = false;
     document.body.style.overflow = 'hidden';
   }
