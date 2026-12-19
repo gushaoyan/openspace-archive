@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开放空间 · 档案收藏</title>
+<meta name="description" content="开放空间（Open Space）非官方粉丝图鉴：角色立绘、映像收藏、头像、表情、手机壁纸。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">ARCHIVE · 开放空间 · 粉丝欣赏页</div>
+  <h1><span class="game">开放空间</span><span class="small">档案收藏</span></h1>
+  <p class="lede">官方立绘 · 映像收藏 · 头像表情 · 手机壁纸</p>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="toolbar">
+  <div class="search"><span class="ico">⌕</span><input id="q" type="search" placeholder="搜索名字 / 编号 / 标题…" autocomplete="off"></div>
+  <div class="tabs" id="tabs"></div>
+</div>
+<main>
+  <div class="meta"><span id="count">载入中…</span></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>没有找到匹配的条目</div>
+</main>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="关闭">×</button>
+  <div class="lb-inner">
+    <div class="lb-stage"><img id="lbImg" alt=""></div>
+    <div class="lb-info">
+      <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-sub" id="lbSub"></div>
+      <p class="lb-desc" id="lbDesc"></p>
+      <a class="lb-dl" id="lbDl" href="#" download>下载原图</a>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>本页为非官方粉丝向图鉴，仅供欣赏与个人收藏；素材版权归原游戏权利人所有。</p>
+  <p class="dim">开放空间 · 档案收藏</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
