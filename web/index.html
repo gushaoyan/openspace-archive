@@ -26,9 +26,18 @@
 <div class="lightbox" id="lightbox" hidden>
   <button class="lb-close" id="lbClose" aria-label="关闭">×</button>
   <div class="lb-inner">
-    <div class="lb-stage"><img id="lbImg" alt=""></div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" alt="">
+      <div class="lb-zoom" id="lbZoom">
+        <button type="button" id="zOut" title="缩小">−</button>
+        <span id="zVal">100%</span>
+        <button type="button" id="zIn" title="放大">＋</button>
+        <button type="button" id="zReset" title="重置">适应</button>
+      </div>
+    </div>
     <div class="lb-info">
       <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-variants" id="lbVariants"></div>
       <div class="lb-sub" id="lbSub"></div>
       <p class="lb-desc" id="lbDesc"></p>
       <a class="lb-dl" id="lbDl" href="#" download>下载原图</a>

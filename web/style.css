@@ -54,8 +54,16 @@ footer .dim{opacity:.7}
 .lightbox{position:fixed;inset:0;z-index:50;background:rgba(8,5,9,.92);display:flex;align-items:center;justify-content:center;padding:24px}
 .lightbox[hidden]{display:none}
 .lb-inner{display:flex;gap:22px;max-width:1400px;max-height:94vh;width:100%;justify-content:center;align-items:center}
-.lb-stage{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;max-height:90vh}
-.lb-stage img{max-width:100%;max-height:88vh;object-fit:contain;border-radius:8px;background:#1a1219}
+.lb-stage{position:relative;flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;height:88vh;max-height:88vh;overflow:hidden;border-radius:12px;background:radial-gradient(circle at 50% 40%,#241822 0%,#150e16 70%);cursor:zoom-in;touch-action:none;user-select:none}
+.lb-stage.grabbing{cursor:grabbing}
+.lb-stage img{max-width:100%;max-height:88vh;object-fit:contain;border-radius:8px;transform-origin:center center;will-change:transform;pointer-events:none;-webkit-user-drag:none}
+.lb-zoom{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:rgba(15,10,14,.82);border:1px solid var(--line);border-radius:999px;padding:4px 8px;z-index:2}
+.lb-zoom button{background:#2a1b24;color:#f3e9df;border:1px solid var(--line);border-radius:999px;min-width:32px;height:32px;padding:0 10px;font-size:14px;cursor:pointer}
+.lb-zoom button:hover{border-color:var(--gold)}
+.lb-zoom span{min-width:52px;text-align:center;font-size:12px;color:var(--gold2);font-variant-numeric:tabular-nums}
+.lb-variants{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px}
+.vchip{background:#241822;border:1px solid var(--line);color:#e4d3c8;border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer}
+.vchip.on{background:linear-gradient(100deg,#e3b47c,#e7a1a9);color:#231319;border-color:transparent;font-weight:700}
 .lb-info{flex:0 0 300px;background:#1b1219;border:1px solid var(--line);border-radius:14px;padding:18px}
 .lb-title{font-size:20px;font-weight:800;color:#fff3e6}
 .lb-sub{color:var(--gold2);font-size:13px;margin-top:6px}
