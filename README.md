@@ -1,3 +1,5 @@
+🌐 在线站点：https://gushaoyan.github.io/openspace-archive/
+
 # 开放空间 · 档案收藏
 
 非官方粉丝向图鉴静态站点（GitHub Pages）。
